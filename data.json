@@ -1,0 +1,131 @@
+{
+ "updatedUtc": "2026-12-19T00:38:36.279071+00:00",
+ "demo": false,
+ "failures": [],
+ "stocks": {
+  "AI.PA": {
+   "stock": {
+    "ticker": "AI.PA",
+    "name": "Air Liquide",
+    "currency": "EUR"
+   },
+   "last": {
+    "date": "2026-12-17",
+    "price": 181.44,
+    "change": -0.2,
+    "changePct": -0.11
+   },
+   "range52": {
+    "low": 141.53,
+    "high": 195.0
+   },
+   "streak": {
+    "up": 0,
+    "down": 8
+   },
+   "liveSession": false,
+   "nextResults": [
+    {
+     "date": "2027-02-19",
+     "event": "2026 Annual Results",
+     "source": "official"
+    }
+   ],
+   "market": "Euronext Paris",
+   "calendar": "https://www.airliquide.com/investors/events-calendar"
+  },
+  "APD": {
+   "stock": {
+    "ticker": "APD",
+    "name": "Air Products",
+    "currency": "USD"
+   },
+   "last": {
+    "date": "2026-12-18",
+    "price": 289.32,
+    "change": 0.49,
+    "changePct": 0.17
+   },
+   "range52": {
+    "low": 239.96,
+    "high": 323.63
+   },
+   "streak": {
+    "up": 2,
+    "down": 0
+   },
+   "liveSession": false,
+   "nextResults": [
+    {
+     "date": "2027-01-29",
+     "event": "Results (date estimated by Yahoo Finance)",
+     "source": "yahoo"
+    }
+   ],
+   "market": "New York (NYSE / Nasdaq)",
+   "calendar": "https://finance.yahoo.com/quote/APD/"
+  },
+  "SU.PA": {
+   "stock": {
+    "ticker": "SU.PA",
+    "name": "Schneider Electric",
+    "currency": "EUR"
+   },
+   "last": {
+    "date": "2026-12-17",
+    "price": 229.65,
+    "change": 8.55,
+    "changePct": 3.867
+   },
+   "range52": {
+    "low": 216.65,
+    "high": 311.0
+   },
+   "streak": {
+    "up": 1,
+    "down": 0
+   },
+   "liveSession": false,
+   "nextResults": [
+    {
+     "date": "2027-02-18",
+     "event": "Results (date estimated by Yahoo Finance)",
+     "source": "yahoo"
+    }
+   ],
+   "market": "Euronext Paris",
+   "calendar": "https://www.se.com/ww/en/about-us/investor-relations/financial-calendar-and-events"
+  },
+  "ECL": {
+   "stock": {
+    "ticker": "ECL",
+    "name": "Ecolab",
+    "currency": "USD"
+   },
+   "last": {
+    "date": "2026-12-18",
+    "price": 302.02,
+    "change": 3.22,
+    "changePct": 1.078
+   },
+   "range52": {
+    "low": 245.73,
+    "high": 315.01
+   },
+   "streak": {
+    "up": 3,
+    "down": 0
+   },
+   "liveSession": false,
+   "nextResults": [
+    {
+     "date": "2027-02-09",
+     "event": "Results (date estimated by Yahoo Finance)",
+     "source": "yahoo"
+    }
+   ],
+   "market": "New York (NYSE / Nasdaq)",
+   "calendar": "https://finance.yahoo.com/quote/ECL/"
+  }
+ }
+}
